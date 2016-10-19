@@ -34,7 +34,7 @@ if you have not already.
 
 3. Customize the scanner for your org before deploying.
   1. Clone the git repository by running
-     `git clone https://github.com/google/policyscanner`
+     `git clone https://github.com/GoogleCloudPlatform/policyscanner.git`
   2. Enter your project ID in the `<app.id>` field in the pom.xml file
       in the root of the git directory.
   3. Enter a version for your app in the `<app.version>` field in the

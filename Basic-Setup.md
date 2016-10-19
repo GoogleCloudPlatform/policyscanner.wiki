@@ -77,7 +77,7 @@ if you have not already.
 The pipeline will write the output of the job to the file specified in the environment variables in appengine-web.xml.
 
 
-# Running Dataflow locally
+# Run Dataflow Locally
 
 When running the App Engine development server, the variables need to be set as environment variables in the shell and must match what's in the appengine-web.xml. You may use the convenience script, `export_devserver_env.sh`, by sourcing it (see below). Note that the script depends on [xmlstarlet](http://xmlstar.sourceforge.net/doc/UG/xmlstarlet-ug.html#idm47077139681232).
 

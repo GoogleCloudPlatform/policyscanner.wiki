@@ -1,9 +1,10 @@
-# Installation
+# Requirements
 
-You will need to deploy this app to App Engine to use it. Also, you will
-need to [create an
-organization](https://cloud.google.com/resource-manager/docs/creating-managing-organization),
-if you have not already.
+* Google Cloud account - Policy Scanner will be deployed to AppEngine
+* Google Cloud Organization - You will need to [create an organization](https://cloud.google.com/resource-manager/docs/creating-managing-organization), if you have not already
+
+
+# Installation
 
 1. Set up Google Cloud to deploy the scanner.
   1. Create a new project by going to the Google Cloud Console and

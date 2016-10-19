@@ -5,19 +5,19 @@ need to [create an
 organization](https://cloud.google.com/resource-manager/docs/creating-managing-organization),
 if you have not already.
 
-1. Set-up Google Cloud to deploy the scanner.
+1. Set up Google Cloud to deploy the scanner.
   1. Create a new project by going to the Google Cloud Console and
-  clicking on "Create Project". Note your [project number and ID](https://support.google.com/cloud/answer/6158840?hl=en).
+  clicking on "Create Project". After you create your project, note your [project number and ID](https://support.google.com/cloud/answer/6158840?hl=en).
   2. Enable [Billing](https://support.google.com/cloud/answer/6158867?hl=en) for your project.
-  3. Enable the following [APIs](https://support.google.com/cloud/answer/6158841?hl=en&ref_topic=6262490):
+  3. Enable the following in [API Manager](https://support.google.com/cloud/answer/6158841?hl=en&ref_topic=6262490):
      * Cloud Resource Manager
-     * Google Dataflow
      * Cloud Storage
+     * Google Dataflow
   4. Add the ["Compute Engine default service account"](https://developers.google.com/identity/protocols/application-default-credentials)
      (`PROJECT_NUMBER-compute@developer.gserviceaccount.com`) to the
      Organization-level IAM settings and give it the "Browser" role.
 
-2. Check your policies into Google Cloud Storage (GCS).
+2. Upload your policies into Google Cloud Storage (GCS).
   1. Create a bucket in GCS (or use an existing one).
      This is where your known-good policies will reside.
   2. Create a folder with the same name as your organization in
@@ -31,8 +31,9 @@ if you have not already.
     2. A sample policy file has been provided in `resources/examples/policies`.
     3. The standard url for a project's policy would be
      `gs://bucket-name/org-id/project-id/POLICY`.
+  5. For more information about policy file format, refer to this [documentation](https://cloud.google.com/iam/docs/granting-changing-revoking-access).
 
-3. Customize the scanner for your org before deploying.
+3. Configure the scanner deploying.
   1. Clone the git repository by running
      `git clone https://github.com/GoogleCloudPlatform/policyscanner.git`
   2. Enter your project ID in the `<app.id>` field in the pom.xml file
@@ -58,11 +59,10 @@ if you have not already.
         Only used when running the pipeline on Google Cloud. Can be the
         same as `POLICY_SCANNER_INPUT_REPOSITORY_URL`.
 
-4. Deploy the app.
+4. Deploy the app to Google Cloud.
   1. If you haven't already, install the [Google Cloud SDK](https://cloud.google.com/sdk/downloads).
-  2. Authenticate with Google Cloud by running `gcloud auth login`.
-     Make sure you login with the same account that you created
-     the project under.
+  2. In your Terminal, running `gcloud auth login`. This should launch Google authentication in your
+     browser. Make sure you login with the same account that you created the project under.
   3. Once you are logged in, you can deploy the app to App Engine by
      navigating to the root of this git repo and running
      `mvn appengine:update`.
@@ -74,7 +74,15 @@ if you have not already.
 
 # Checking Output
 
-The pipeline will write the output of the job to the file specified in the
-environment variables in appengine-web.xml. When running the App Engine
-development server, the variables need to be set manually in the shell and
-must match what's in the appengine-web.xml.
+The pipeline will write the output of the job to the file specified in the environment variables in appengine-web.xml.
+
+
+# Running Dataflow locally
+
+When running the App Engine development server, the variables need to be set as environment variables in the shell and must match what's in the appengine-web.xml. You may use the convenience script, `export_devserver_env.sh`, by sourcing it (see below). Note that the script depends on [xmlstarlet](http://xmlstar.sourceforge.net/doc/UG/xmlstarlet-ug.html#idm47077139681232).
+
+```
+$ . export_devserver_env.sh
+```
+
+Also make sure that you set `POLICY_SCANNER_EXECUTE_ON_CLOUD` to `FALSE` in your appengine-web.xml.

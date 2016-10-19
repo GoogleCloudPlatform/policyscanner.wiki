@@ -89,3 +89,8 @@ $ . export_devserver_env.sh
 ```
 
 Also make sure that you set `POLICY_SCANNER_EXECUTE_ON_CLOUD` to `FALSE` in your appengine-web.xml.
+
+
+# Cron configuration
+
+In `src/main/webapp/WEB-INF/cron.xml`, you can change the frequency at which to run the scanner. You can find more information about [cron in the Google Cloud documentation](https://cloud.google.com/appengine/docs/java/config/cron).

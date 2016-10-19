@@ -11,7 +11,7 @@ if you have not already.
   2. Enable [Billing](https://support.google.com/cloud/answer/6158867?hl=en) for your project.
   3. Enable the following [APIs](https://support.google.com/cloud/answer/6158841?hl=en&ref_topic=6262490):
      * Cloud Resource Manager
-     * Cloud Dataflow
+     * Google Dataflow
      * Cloud Storage
   4. Add the ["Compute Engine default service account"](https://developers.google.com/identity/protocols/application-default-credentials)
      (`PROJECT_NUMBER-compute@developer.gserviceaccount.com`) to the

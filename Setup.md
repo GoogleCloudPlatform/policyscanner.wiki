@@ -2,7 +2,8 @@
 
 * Google Cloud account - Policy Scanner will be deployed to AppEngine
 * Google Cloud Organization - You will need to [create an organization](https://cloud.google.com/resource-manager/docs/creating-managing-organization), if you have not already
-
+* [JDK 1.7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - You can check what version you have by going to your terminal and running `javac -version`. If you don't have the Java Development Kit (JDK) installed, you need to install it in order to deploy the project as well as run it locally. Make sure to get JDK, not just Java SE.
+* [Apache Maven](https://maven.apache.org/download.cgi) - for deploying the scanner
 
 # Installation
 

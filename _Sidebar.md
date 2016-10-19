@@ -1,4 +1,5 @@
 * [[Home|Home]]
 * [[Basic Setup|Basic-Setup]]
+** [[Installation|Basic-Setup#Installation]]
 * [[Sync Git Repo|Sync-Git-Repo]]
 * [[Dataflow Concepts|Dataflow-Concepts]]

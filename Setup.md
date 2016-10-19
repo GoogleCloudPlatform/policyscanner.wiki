@@ -1,6 +1,7 @@
 # Requirements
 
 * Google Cloud account - Policy Scanner will be deployed to AppEngine
+* [Google Cloud SDK](https://cloud.google.com/sdk/downloads) - For running commandline tools related to your project
 * Google Cloud Organization - [Create an organization](https://cloud.google.com/resource-manager/docs/creating-managing-organization), if you have not already
 * [JDK 1.7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - Check what Java Development Kit (JDK) version you have by going to your terminal and running `javac -version`. If you don't have it already, you'll need to install it. Make sure to get JDK, not just Java SE.
 * [Apache Maven](https://maven.apache.org/download.cgi) - for deploying the scanner
@@ -64,14 +65,12 @@
         same as `POLICY_SCANNER_INPUT_REPOSITORY_URL`.
 
 4. Deploy the app to Google Cloud.
-  1. If you haven't already, install the [Google Cloud SDK](https://cloud.google.com/sdk/downloads).
-  2. In your Terminal, running `gcloud auth login`. This should launch Google authentication in your
+  1. In your Terminal, running `gcloud auth login`. This should launch Google authentication in your
      browser. Make sure you login with the same account that you created the project under.
-  3. Once you are logged in, you can deploy the app to App Engine by
-     navigating to the root of this git repo and running
-     `mvn appengine:update`.
-  4. Once the app has deployed, you can point your browser to the
-     check_states endpoint
+  2. Once you are logged in, you can deploy the app to App Engine by going to your terminal,
+     navigating to the root directory of your project, and running `mvn appengine:update`.
+  3. Once the app has deployed, you can point your browser to the
+     `check_states` endpoint
      (e.g. `https://PROJECT_ID.appspot.com/check_states`) to see the
      result of executing the scanner on your organization's projects.
 

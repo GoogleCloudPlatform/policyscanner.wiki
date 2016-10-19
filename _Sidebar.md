@@ -1,5 +1,5 @@
 * [[Home|Home]]
-* [[Basic Setup|Basic-Setup]]
+* [[Setup|Setup]]
      * [[Requirements|Basic-Setup#requirements]]
      * [[Installation|Basic-Setup#installation]]
      * [[Checking Output|Basic-Setup#checking-output]]

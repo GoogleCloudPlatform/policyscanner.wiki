@@ -4,5 +4,5 @@
      * [[Installation|Setup#installation]]
      * [[Checking Output|Setup#checking-output]]
      * [[Run Dataflow Locally|Setup#run-dataflow-locally]]
-* [[Sync Git Repo|Sync-Git-Repo]]
+* [[Policy Repo|Policy-Repo]]
 * [[Dataflow Concepts|Dataflow-Concepts]]

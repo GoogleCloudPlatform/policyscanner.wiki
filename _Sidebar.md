@@ -1,5 +1,7 @@
 * [[Home|Home]]
 * [[Basic Setup|Basic-Setup]]
-     * [[Installation|Basic-Setup#Installation]]
+     * [[Installation|Basic-Setup#installation]]
+     * [[Checking Output|Basic-Setup#checking-output]]
+     * [[Run Dataflow Locally|Basic-Setup#run-dataflow-locally]]
 * [[Sync Git Repo|Sync-Git-Repo]]
 * [[Dataflow Concepts|Dataflow-Concepts]]

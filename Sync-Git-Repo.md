@@ -1,5 +1,3 @@
-# Sync a git repo
-
 NOTE: this is an experimental feature and only works for public git repos.
 We do NOT recommend using it for your actual policies!
 

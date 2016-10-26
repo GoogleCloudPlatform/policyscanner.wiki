@@ -26,9 +26,9 @@
      Organization-level IAM settings and give it the "Browser" role.
 
 2. Upload your policies into Google Cloud Storage (GCS).
-  1. Create a bucket in GCS (or use an existing one).
+  1. Create a bucket in GCS (or use an existing one, like the default `PROJECTID.appspot.com`).
      This is where your known-good policies will reside.
-  2. Create a folder with the same name as your organization in
+  2. Create a folder and name it your organization name (case and punctuation sensitive) in
      the bucket that you just created.
   3. For every project in the organization whose policy you wish to
      check in, create a folder with the same ID as the project.
@@ -41,35 +41,35 @@
        `gs://bucket-name/org-id/project-id/POLICY`.
   5. For more information about policy file format, refer to this [documentation](https://cloud.google.com/iam/docs/granting-changing-revoking-access).
 
-3. Configure the scanner deploying.
-  1. Clone the git repository by running  
+3. Configure the project.
+  1. Clone this repository:  
      `git clone https://github.com/GoogleCloudPlatform/policyscanner.git`
   2. Enter your project ID in the `<app.id>` field in the pom.xml file
       in the root of the git directory.
   3. Enter a version for your app in the `<app.version>` field in the
      pom.xml file. This is set to 1 by default.
   4. If you are running one of the built-in pipelines, make sure you
-     update all the environment variables needed by it in
+     update the environment variables in
      `src/main/webapp/WEB-INF/appengine-web.xml`. The following
      variables need to be set.
     1. `POLICY_SCANNER_ORG_NAME` - the name of the org you want to scan.
     2. `POLICY_SCANNER_ORG_ID` - the numeric ID of the org you want to scan.
     3. `POLICY_SCANNER_INPUT_REPOSITORY_URL` - the name of the GCS bucket that
        contains the checked-in policies, e.g. "sample-project-879.appspot.com".
-    4. `POLICY_SCANNER_SINK_URL` - the url of the file to which the output of
-       the scanner will be written, e.g.  
+    4. `POLICY_SCANNER_SINK_URL` - a prefix for your output files (must start with "gs://"), e.g.  
        `gs://sample-project-879.appspot.com/OUTPUT`.
     5. `POLICY_SCANNER_EXECUTE_ON_CLOUD` - "TRUE" if you are running the
         pipeline on Google Cloud; otherwise, "FALSE" if you are running
         the local Dataflow runner.
-    6. `POLICY_SCANNER_DATAFLOW_TMP_BUCKET` - a GCS bucket where Dataflow
+    6. `POLICY_SCANNER_DATAFLOW_TMP_BUCKET` - the name of the GCS bucket where Dataflow
         will store temporary files during the execution of the pipeline.
-        Only used when running the pipeline on Google Cloud. Can be the
+        This is only used when running the pipeline on Google Cloud. Can be the
         same as `POLICY_SCANNER_INPUT_REPOSITORY_URL`.
 
-4. Deploy the app to Google Cloud.
-  1. In your Terminal, running `gcloud auth login`. This should launch Google authentication in your
-     browser. Make sure you login with the same account that you created the project under.
+4. Deploy to Google Cloud.
+  1. In your Terminal, run `gcloud auth login`. This should open a browser window and
+     take you to Google to log in. Make sure you login with the same account that 
+     you created the project under.
   2. Once you are logged in, you can deploy the app to App Engine by going to your terminal,
      navigating to the root directory of your project, and running  
      `mvn appengine:update`.
@@ -84,12 +84,13 @@
 The pipeline will write the output of the job to the file specified in the environment variables in appengine-web.xml.
 
 
-# Run Dataflow Locally
+# Run Policy Scanner Locally
 
 When running the App Engine development server, the variables need to be set as environment variables in the shell and must match what's in the appengine-web.xml. You may use the convenience script, `export_devserver_env.sh`, by sourcing it (see below). Note that the script depends on [xmlstarlet](http://xmlstar.sourceforge.net/doc/UG/xmlstarlet-ug.html#idm47077139681232).
 
 ```
 $ . export_devserver_env.sh
+$ mvn appengine:devserver
 ```
 
 Also make sure that you set `POLICY_SCANNER_EXECUTE_ON_CLOUD` to `FALSE` in your appengine-web.xml.

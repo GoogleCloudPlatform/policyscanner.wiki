@@ -37,12 +37,12 @@
      bindings that define that policy in JSON form.
     1. Make sure that the type of this file is set to "text/plain" in GCS.
     2. A sample policy file has been provided in `resources/examples/policies`.
-    3. The standard url for a project's policy would be
-     `gs://bucket-name/org-id/project-id/POLICY`.
+    3. The standard url for a project's policy would be  
+       `gs://bucket-name/org-id/project-id/POLICY`.
   5. For more information about policy file format, refer to this [documentation](https://cloud.google.com/iam/docs/granting-changing-revoking-access).
 
 3. Configure the scanner deploying.
-  1. Clone the git repository by running
+  1. Clone the git repository by running  
      `git clone https://github.com/GoogleCloudPlatform/policyscanner.git`
   2. Enter your project ID in the `<app.id>` field in the pom.xml file
       in the root of the git directory.
@@ -57,7 +57,7 @@
     3. `POLICY_SCANNER_INPUT_REPOSITORY_URL` - the name of the GCS bucket that
        contains the checked-in policies, e.g. "sample-project-879.appspot.com".
     4. `POLICY_SCANNER_SINK_URL` - the url of the file to which the output of
-       the scanner will be written, e.g.
+       the scanner will be written, e.g.  
        `gs://sample-project-879.appspot.com/OUTPUT`.
     5. `POLICY_SCANNER_EXECUTE_ON_CLOUD` - "TRUE" if you are running the
         pipeline on Google Cloud; otherwise, "FALSE" if you are running
@@ -71,7 +71,8 @@
   1. In your Terminal, running `gcloud auth login`. This should launch Google authentication in your
      browser. Make sure you login with the same account that you created the project under.
   2. Once you are logged in, you can deploy the app to App Engine by going to your terminal,
-     navigating to the root directory of your project, and running `mvn appengine:update`.
+     navigating to the root directory of your project, and running  
+     `mvn appengine:update`.
   3. Once the app has deployed, you can point your browser to the
      `check_states` endpoint
      (e.g. `https://PROJECT_ID.appspot.com/check_states`) to see the

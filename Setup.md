@@ -11,10 +11,14 @@
 # Installation
 
 1. Set up Google Cloud to deploy the scanner.
-  1. Create a new project by going to the Google Cloud Console and
-  clicking on "Create Project". After you create your project, note your [project number and ID](https://support.google.com/cloud/answer/6158840?hl=en).
-  2. Enable [Billing](https://support.google.com/cloud/answer/6158867?hl=en) for your project.
-  3. Enable the following in [API Manager](https://support.google.com/cloud/answer/6158841?hl=en&ref_topic=6262490):
+  1. Create a new project and AppEngine app.
+```
+$ gcloud alpha projects create PROJECT_ID
+$ gcloud beta app create --region=SOME_REGION
+```
+  2. After you create your project, note your [project number and ID](https://support.google.com/cloud/answer/6158840?hl=en).
+  3. Enable [Billing](https://support.google.com/cloud/answer/6158867?hl=en) for your project.
+  4. Enable the following in [API Manager](https://support.google.com/cloud/answer/6158841?hl=en&ref_topic=6262490):
      * Cloud Resource Manager
      * Cloud Storage
      * Google Dataflow

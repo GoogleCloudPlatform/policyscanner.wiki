@@ -22,7 +22,7 @@ $ gcloud beta app create --region=SOME_REGION
      * Cloud Resource Manager
      * Cloud Storage
      * Google Dataflow
-  4. Add the ["Compute Engine default service account"](https://developers.google.com/identity/protocols/application-default-credentials)
+  5. Add the ["Compute Engine default service account"](https://developers.google.com/identity/protocols/application-default-credentials)
      (`PROJECT_NUMBER-compute@developer.gserviceaccount.com`) to the
      Organization-level IAM settings and give it the "Browser" role.
 

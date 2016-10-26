@@ -11,18 +11,15 @@
 # Installation
 
 1. Set up Google Cloud to deploy the scanner.
-  1. Create a new project and AppEngine app.
-```
-$ gcloud alpha projects create PROJECT_ID
-$ gcloud beta app create --region=SOME_REGION
-```
-  2. After you create your project, note your [project number and ID](https://support.google.com/cloud/answer/6158840?hl=en).
-  3. Enable [Billing](https://support.google.com/cloud/answer/6158867?hl=en) for your project.
-  4. Enable the following in [API Manager](https://support.google.com/cloud/answer/6158841?hl=en&ref_topic=6262490):
+  1. Create a new project with a unique PROJECT_ID: `gcloud alpha projects create PROJECT_ID`
+  2. Then create an AppEngine app: `gcloud beta app create --region=SOME_REGION`
+  3. After you create your project, note your [project number and ID](https://support.google.com/cloud/answer/6158840?hl=en).
+  4. Enable [Billing](https://support.google.com/cloud/answer/6158867?hl=en) for your project.
+  5. Enable the following in [API Manager](https://support.google.com/cloud/answer/6158841?hl=en&ref_topic=6262490):
      * Cloud Resource Manager
      * Cloud Storage
      * Google Dataflow
-  5. Add the ["Compute Engine default service account"](https://developers.google.com/identity/protocols/application-default-credentials)
+  6. Add the ["Compute Engine default service account"](https://developers.google.com/identity/protocols/application-default-credentials)
      (`PROJECT_NUMBER-compute@developer.gserviceaccount.com`) to the
      Organization-level IAM settings and give it the "Browser" role.
 

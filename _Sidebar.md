@@ -3,7 +3,7 @@
      * [[Requirements|Setup#requirements]]
      * [[Installation|Setup#installation]]
      * [[Checking Output|Setup#checking-output]]
-     * [[Run Dataflow Locally|Setup#run-dataflow-locally]]
+     * [[Run Policy Scanner Locally|Setup#run-policy-scanner-locally]]
      * [[Cron Configuration|Setup#cron-configuration]]
 * [[Policy Repo|Policy-Repo]]
 * [[Dataflow Concepts|Dataflow-Concepts]]

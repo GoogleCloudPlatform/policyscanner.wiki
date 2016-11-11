@@ -10,8 +10,11 @@
 
 # Installation
 
-1. Set up Google Cloud to deploy the scanner.
-  1. Create a new project with a unique PROJECT_ID:  
+1. Login to Google Cloud.
+  1. In your Terminal, run `gcloud auth login`. This should open a browser window and take you to Google to log in.
+  2. Login with the same account that you created the project under.
+2. Set up Google Cloud to deploy the scanner.
+  1. In Terminal, create a new project with a unique PROJECT_ID:  
      `gcloud alpha projects create PROJECT_ID`
   2. Then create an AppEngine app:  
      `gcloud beta app create --region=SOME_REGION`
@@ -25,7 +28,7 @@
      (`PROJECT_NUMBER-compute@developer.gserviceaccount.com`) to the
      Organization-level IAM settings and give it the "Browser" role.
 
-2. Upload your policies into Google Cloud Storage (GCS).
+3. Upload your policies into Google Cloud Storage (GCS).
   1. Create a bucket in GCS (or use an existing one, like the default `PROJECTID.appspot.com`).
      This is where your known-good policies will reside.
   2. Create a folder and name it your organization name (case and punctuation sensitive) in
@@ -41,7 +44,7 @@
        `gs://bucket-name/org-id/project-id/POLICY`.
   5. For more information about policy file format, refer to this [documentation](https://cloud.google.com/iam/docs/granting-changing-revoking-access).
 
-3. Configure the project.
+4. Configure the project.
   1. Clone this repository:  
      `git clone https://github.com/GoogleCloudPlatform/policyscanner.git`
   2. Enter your project ID in the `<app.id>` field in the pom.xml file
@@ -66,7 +69,7 @@
         This is only used when running the pipeline on Google Cloud. Can be the
         same as `POLICY_SCANNER_INPUT_REPOSITORY_URL`.
 
-4. Deploy to Google Cloud.
+5. Deploy to Google Cloud.
   1. In your Terminal, run `gcloud auth login`. This should open a browser window and
      take you to Google to log in. Make sure you login with the same account that 
      you created the project under.

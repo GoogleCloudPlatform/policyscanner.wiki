@@ -11,13 +11,16 @@
 # Installation
 
 1. Login to Google Cloud.
+
   1. In your Terminal, run `gcloud auth login`. This should open a browser window and take you to Google to log in.
   2. Login with the same account that you created the project under.
+
 2. Set up Google Cloud to deploy the scanner.
   1. In Terminal, create a new project with a unique PROJECT_ID:  
      `gcloud alpha projects create PROJECT_ID`
-  2. Then create an AppEngine app:  
-     `gcloud beta app create --region=SOME_REGION`
+  2. Then create an AppEngine app in your chosen region:  
+     `gcloud app regions list`  
+     `gcloud app create --region=SOME_REGION`
   3. After you create your project, note your [project number and ID](https://support.google.com/cloud/answer/6158840?hl=en).
   4. Enable [Billing](https://support.google.com/cloud/answer/6158867?hl=en) for your project.
   5. Enable the following in [API Manager](https://support.google.com/cloud/answer/6158841?hl=en&ref_topic=6262490):

@@ -18,15 +18,13 @@
 2. Set up Google Cloud to deploy the scanner.
   1. In Terminal, create a new project with a unique PROJECT_ID:  
      `gcloud alpha projects create PROJECT_ID`
-  2. Then create an AppEngine app in your chosen region:  
-     `gcloud app regions list`  
-     `gcloud app create --region=SOME_REGION`
+  2. Then create an AppEngine app:  
+     `gcloud app create`
   3. After you create your project, note your [project number and ID](https://support.google.com/cloud/answer/6158840?hl=en).
   4. Enable [Billing](https://support.google.com/cloud/answer/6158867?hl=en) for your project.
   5. Enable the following in [API Manager](https://support.google.com/cloud/answer/6158841?hl=en&ref_topic=6262490):
-     * Cloud Resource Manager
-     * Cloud Storage
-     * Google Dataflow
+     * Resource Manager
+     * Dataflow
   6. Add the ["Compute Engine default service account"](https://developers.google.com/identity/protocols/application-default-credentials)
      (`PROJECT_NUMBER-compute@developer.gserviceaccount.com`) to the
      Organization-level IAM settings and give it the "Browser" role.

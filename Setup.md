@@ -65,17 +65,13 @@
         This is only used when running the pipeline on Google Cloud. Can be the
         same as `POLICY_SCANNER_INPUT_REPOSITORY_URL`.
 
-5. Deploy to Google Cloud.
-  1. In your Terminal, run `gcloud auth login`. This should open a browser window and
-     take you to Google to log in. Make sure you login with the same account that 
-     you created the project under.
-  2. Once you are logged in, you can deploy the app to App Engine by going to your terminal,
+# Deployment
+  1. Once your project is set up, you can deploy the app to App Engine by going to your terminal,
      navigating to the root directory of your project, and running  
      `mvn appengine:update`.
-  3. Once the app has deployed, you can point your browser to the
-     `check_states` endpoint
-     (e.g. `https://PROJECT_ID.appspot.com/check_states`) to see the
-     result of executing the scanner on your organization's projects.
+  2. Once the app has deployed, you can access the `check_states` endpoint
+     (e.g. `https://PROJECT_ID.appspot.com/check_states`) to run the scanner
+     on your organization's projects.
 
 
 # Checking Output

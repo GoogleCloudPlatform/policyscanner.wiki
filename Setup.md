@@ -60,10 +60,7 @@
        contains the checked-in policies, e.g. "sample-project-879.appspot.com".
     4. `POLICY_SCANNER_SINK_URL` - a prefix for your output files (must start with "gs://"), e.g.  
        `gs://sample-project-879.appspot.com/OUTPUT`.
-    5. `POLICY_SCANNER_EXECUTE_ON_CLOUD` - "TRUE" if you are running the
-        pipeline on Google Cloud; otherwise, "FALSE" if you are running
-        the local Dataflow runner.
-    6. `POLICY_SCANNER_DATAFLOW_TMP_BUCKET` - the name of the GCS bucket where Dataflow
+    5. `POLICY_SCANNER_DATAFLOW_TMP_BUCKET` - the name of the GCS bucket where Dataflow
         will store temporary files during the execution of the pipeline.
         This is only used when running the pipeline on Google Cloud. Can be the
         same as `POLICY_SCANNER_INPUT_REPOSITORY_URL`.

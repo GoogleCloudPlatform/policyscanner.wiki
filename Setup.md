@@ -52,10 +52,8 @@
       in the root of the git directory.
   3. Enter a version for your app in the `<app.version>` field in the
      pom.xml file. This is set to 1 by default.
-  4. If you are running one of the built-in pipelines, make sure you
-     update the environment variables in
-     `src/main/webapp/WEB-INF/appengine-web.xml`. The following
-     variables need to be set.
+  4. Update the following environment variables in
+     `src/main/webapp/WEB-INF/appengine-web.xml`:
     1. `POLICY_SCANNER_ORG_NAME` - the name of the org you want to scan.
     2. `POLICY_SCANNER_ORG_ID` - the numeric ID of the org you want to scan.
     3. `POLICY_SCANNER_INPUT_REPOSITORY_URL` - the name of the GCS bucket that

@@ -6,5 +6,5 @@
      * [[Checking Output|Setup#checking-output]]
      * [[Run Policy Scanner Locally|Setup#run-policy-scanner-locally]]
      * [[Cron Configuration|Setup#cron-configuration]]
-* [[Policy Repo|Policy-Repo]]
+* [[Policy Versioning|Policy-Versioning]]
 * [[Dataflow Concepts|Dataflow-Concepts]]

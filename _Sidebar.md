@@ -2,6 +2,7 @@
 * [[Setup|Setup]]
      * [[Requirements|Setup#requirements]]
      * [[Installation|Setup#installation]]
+     * [[Deployment|Setup#deployment]]
      * [[Checking Output|Setup#checking-output]]
      * [[Run Policy Scanner Locally|Setup#run-policy-scanner-locally]]
      * [[Cron Configuration|Setup#cron-configuration]]

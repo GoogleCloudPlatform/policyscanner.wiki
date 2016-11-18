@@ -5,7 +5,7 @@
 * Google Cloud Organization - [Create an organization](https://cloud.google.com/resource-manager/docs/creating-managing-organization), if you have not already
 * [JDK 1.7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - Check what Java Development Kit (JDK) version you have by going to your terminal and running `javac -version`. If you don't have it already, you'll need to install it. Make sure to get JDK, not just Java SE.
 * [Apache Maven](https://maven.apache.org/download.cgi) - for deploying the scanner
-* [xmlstarlet](http://xmlstar.sourceforge.net/doc/UG/) - If you are using the `export_devserver_env.sh` script for running the project locally
+* Python - for running the setup/local devserver script
 
 
 # Installation

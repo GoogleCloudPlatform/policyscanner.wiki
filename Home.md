@@ -1,1 +1,1 @@
-Policy Scanner is currently designed to scan the IAM policies for your GCP projects, compare them to some pre-defined known-good policies, and then output the diffs between the policies.
+Policy Scanner scans the IAM policies for your GCP projects, compares them to some known-good policies, and then output the deltas between the policies.

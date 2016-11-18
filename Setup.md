@@ -65,30 +65,6 @@
         This is only used when running the pipeline on Google Cloud. Can be the
         same as `POLICY_SCANNER_INPUT_REPOSITORY_URL`.
 
-# Deployment
-  1. Once your project is set up, you can deploy the app to App Engine by going to your terminal,
-     navigating to the root directory of your project, and running  
-     `mvn appengine:update`.
-  2. Once the app has deployed, you can access the `check_states` endpoint
-     (e.g. `https://PROJECT_ID.appspot.com/check_states`) to run the scanner
-     on your organization's projects.
-
-
-# Checking Output
-
-The pipeline will write the output of the job to the file specified in the environment variables in appengine-web.xml.
-
-
-# Run Policy Scanner Locally
-
-When running the App Engine development server, the variables need to be set as environment variables in the shell and must match what's in the appengine-web.xml. You may use the convenience script, `export_devserver_env.sh`, by sourcing it (see below). Note that the script depends on [xmlstarlet](http://xmlstar.sourceforge.net/doc/UG/xmlstarlet-ug.html#idm47077139681232).
-
-```
-$ . export_devserver_env.sh
-$ mvn appengine:devserver
-```
-
-
 # Cron configuration
 
 In `src/main/webapp/WEB-INF/cron.xml`, you can change the frequency at which to run the scanner. You can find more information about [cron in the Google Cloud documentation](https://cloud.google.com/appengine/docs/java/config/cron).

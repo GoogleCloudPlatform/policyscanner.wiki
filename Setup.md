@@ -88,8 +88,6 @@ $ . export_devserver_env.sh
 $ mvn appengine:devserver
 ```
 
-Also make sure that you set `POLICY_SCANNER_EXECUTE_ON_CLOUD` to `FALSE` in your appengine-web.xml.
-
 
 # Cron configuration
 

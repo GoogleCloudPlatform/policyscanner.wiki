@@ -68,6 +68,8 @@
 # Running the Scanner
 After finishing your setup and configuration, it's time to [[deploy|Deployment]].
 
-# Cron configuration
+# Other Configuration
 
+## Cron
 In `src/main/webapp/WEB-INF/cron.xml`, you can change the frequency at which to run the scanner. You can find more information about [cron in the Google Cloud documentation](https://cloud.google.com/appengine/docs/java/config/cron).
+

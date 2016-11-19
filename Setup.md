@@ -65,7 +65,8 @@
         This is only used when running the pipeline on Google Cloud. Can be the
         same as `POLICY_SCANNER_INPUT_REPOSITORY_URL`.
 
-5. After finishing your setup and configuration, it's time to [[deploy|Deployment]].
+# Running the Scanner
+After finishing your setup and configuration, it's time to [[deploy|Deployment]].
 
 # Cron configuration
 

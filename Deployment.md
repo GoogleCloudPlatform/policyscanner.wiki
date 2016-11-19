@@ -7,7 +7,9 @@ $ python run_devserver.py
 
 This will launch a local server listening on port 8080. You can run the scanner by accessing this url:
 
+```
 http://localhost:8080/check_states
+```
 
 # Google Cloud
   1. Once your project is set up, you can deploy the app to App Engine by going to your terminal,

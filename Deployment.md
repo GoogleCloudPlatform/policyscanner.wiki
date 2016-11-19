@@ -1,5 +1,5 @@
 # Local Server
-You can use the `run_devserver.py` script to run the Policy Scanner locally.
+To run Policy Scanner locally, use the `run_devserver.py` script.
 
 ```
 $ python run_devserver.py
@@ -12,12 +12,19 @@ http://localhost:8080/check_states
 ```
 
 # Google Cloud
-  1. Once your project is set up, you can deploy the app to App Engine by going to your terminal,
-     navigating to the root directory of your project, and running  
-     `mvn appengine:update`.
-  2. After deploying your app, you can access the `check_states` endpoint
-     (e.g. `https://PROJECT_ID.appspot.com/check_states`) to run the scanner
-     on your organization's projects.
+If you want to have access to things like cron and scalable Dataflow jobs, you should deploy Policy Scanner to Cloud Platform:
+
+```
+$ mvn appengine:update
+```
+
+After the command completes, check whether you can access Policy Scanner, e.g. `https://PROJECT_ID.appspot.com/`.
+
+To run the scanner, you would access `/check_states`, e.g.
+
+```
+https://policyscanner-projectid.appspot.com/check_states
+```
 
 # Checking Output
 

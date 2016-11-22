@@ -70,6 +70,9 @@ After finishing your setup and configuration, it's time to [[deploy|Deployment]]
 
 ## Other Configuration
 
+### IAM Roles
+See the [[full table|IAM-Role-Matrix]] of IAM roles.
+
 ### Cron
 In `src/main/webapp/WEB-INF/cron.xml`, you can change the frequency at which to run the scanner. You can find more information about [cron in the Google Cloud documentation](https://cloud.google.com/appengine/docs/java/config/cron).
 

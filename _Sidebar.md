@@ -4,6 +4,7 @@
      * [[Installation|Setup#installation]]
      * [[Running the Scanner|Setup#running-the-scanner]]
      * [[Other Configuration|Setup#other-configuration]]
+          * [[IAM roles|Setup#iam-roles]]
           * [[Cron|Setup#cron]]
 * [[Deployment|Deployment]]
      * [[Local Server|Deployment#local-server]]

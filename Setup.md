@@ -1,4 +1,4 @@
-# Requirements
+## Requirements
 
 * Google Cloud account - Policy Scanner will be deployed to AppEngine
 * [Google Cloud SDK](https://cloud.google.com/sdk/downloads) - For running commandline tools related to your project
@@ -8,7 +8,7 @@
 * Python - for running the setup/local devserver script
 
 
-# Installation
+## Installation
 
 1. Login to Google Cloud.
 
@@ -65,11 +65,11 @@
         This is only used when running the pipeline on Google Cloud. Can be the
         same as `POLICY_SCANNER_INPUT_REPOSITORY_URL`.
 
-# Running the Scanner
+## Running the Scanner
 After finishing your setup and configuration, it's time to [[deploy|Deployment]].
 
-# Other Configuration
+## Other Configuration
 
-## Cron
+### Cron
 In `src/main/webapp/WEB-INF/cron.xml`, you can change the frequency at which to run the scanner. You can find more information about [cron in the Google Cloud documentation](https://cloud.google.com/appengine/docs/java/config/cron).
 

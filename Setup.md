@@ -13,7 +13,7 @@
 1. Login to Google Cloud.
 
   1. In your Terminal, run `gcloud auth login`. This should open a browser window and take you to Google to log in.
-  2. Login with the same account that you created the project under.
+  2. Login with the Google account that you'll use to create your project.
 
 2. Set up Google Cloud to deploy the scanner.
   1. In Terminal, create a new project with a unique PROJECT_ID:  

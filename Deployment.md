@@ -1,4 +1,4 @@
-# Local Server
+## Local Server
 To run Policy Scanner locally, you need to auth your application default credentials. (This saves an access token for your application so it can access the Dataflow and Resource Manager APIs.)
 
 ```
@@ -19,7 +19,7 @@ This will launch a local server listening on port 8080. Start the scanner by acc
 http://localhost:8080/check_states
 ```
 
-# Google Cloud
+## Google Cloud
 If you want to have access to things like cron and scalable Dataflow jobs, you should deploy Policy Scanner to Cloud Platform:
 
 ```
@@ -34,6 +34,6 @@ To run the scanner, you would access `/check_states`, e.g.
 https://policyscanner-projectid.appspot.com/check_states
 ```
 
-# Checking Output
+## Checking Output
 
 The pipeline will write the output of the job to the file specified in the environment variables in appengine-web.xml.

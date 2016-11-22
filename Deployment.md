@@ -1,5 +1,5 @@
 ## Local Server
-To run Policy Scanner locally, you need to auth your application default credentials. (This saves an access token for your application so it can access the Dataflow and Resource Manager APIs.)
+To run Policy Scanner locally, proxy your user account/identity for the application default credentials. (This saves an access token for your application so it can access the Dataflow and Resource Manager APIs.) Your account (or the group your account is in) must be added to the project IAM and requires "Storage Object Creator" access to write to the output bucket.
 
 ```
 $ gcloud auth application-default login

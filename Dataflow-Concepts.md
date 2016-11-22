@@ -1,41 +1,29 @@
-# Concept
+# Dataflow Essentials
 
-The functional unit of the processing for this tool is an action.
-An action is just a Dataflow DoFn transform that accepts some input,
-processes it, and produces an output, with some caveats.
-An action can accept multiple inputs, and have multiple outputs,
-which is realized through side inputs and side outputs.
-For more information on this, read
-[Dataflow Transforms](https://support.google.com/cloud/answer/6158840?hl=en)
+At the heart of Policy Scanner is [Google Cloud Dataflow](https://cloud.google.com/dataflow/), which executes parallel batch processing jobs to join policies and handle the input and output. These jobs are called ["pipelines"](https://cloud.google.com/dataflow/model/pipelines) in Dataflow.
 
+The two essential building blocks for a pipeline are data (both input and output) and data transforms.
 
-You can chain actions to make a pipeline and execute it in the cloud.
-You can find built-in actions in
+1. Input and Output: Dataflow can accept input and output in different formats, e.g. reading from Cloud Storage and writing to Datastore.
+2. [Dataflow Transforms](https://cloud.google.com/dataflow/model/transforms): Also known as DoFns, these take input data (such as a policy file) and transform it to some output (e.g. extract more information, change the format).
+
+You can chain transforms to make a pipeline and execute it in the cloud.
+Policy Scanner has several built-in actions in
 `com.google.cloud.security.scanner.actions`.
 
-If you need a custom action, you can write your own and combine it
+# Developing your own transforms
+If you need a custom action or pipeline, you can write your own and combine it
 with the provided actions.
 
-There are pre-built pipelines which can be found in
-`com.google.cloud.security.scanner.pipelines`. To use the built-in
-pipelines, you have to modify the hardcoded bucket and organization IDs
-parameters in the servlets that use these pipelines.
+There are two pre-built pipelines which can be found in `com.google.cloud.security.scanner.pipelines`.
 
-The servlets are located in `com.google.cloud.security.scanner.servlets`.
-There are two pipelines that are provided:
-
-- `LiveStateChecker`: This compares the policies of all the projects in
-  your organization with their checked-in counterparts in GCS and writes
-  the output, which consists of all the discrepancies, in a file called
-  `checkedStateOutputMessages.txt-00000-of-00001` in the root of the
-  bucket specified in the code.
-- `DesiredStateEnforcer`: This compares the policies of all the projects
-  in your organization with their checked-in counterparts in
-  GCS and automatically fixes the policy of the project
-  to the one specified in repository in Google Cloud Storage.
-  Additionally, a log of all the policies changed is written to a file
-  called `checkedStateOutputMessages.txt-00000-of-00001` in the root of
-  the bucket specified in the code.
+- `LiveStateChecker`: This compares the IAM policies of all the projects
+  in your organization with their known-good policies and writes
+  the diff results in an output file.
+- `DesiredStateEnforcer`: This compares the IAM policies of all the projects
+  in your organization with their known-good policies in
+  GCS and automatically resets any policies that deviate from the known-good.
+  Additionally, a log of all the policies changed is written to an output file.
 
 Once you have made the desired changes, make sure that the App Engine
 configuration file in `src/main/webapp/WEB-INF/appengine-web.xml` reflects
@@ -52,6 +40,3 @@ to hit your desired URL endpoints at regular intervals.
 Once you have made your changes, navigate to the root of the project and run
 `mvn appengine:update` to deploy the app.
 
-Make sure that you are logged into Google Cloud on your system by
-running `gcloud auth login`. This will open a browser window where you
-can login to your Google account.

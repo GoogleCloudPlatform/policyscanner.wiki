@@ -1,11 +1,19 @@
 # Local Server
-To run Policy Scanner locally, use the `run_devserver.py` script.
+To run Policy Scanner locally, you need to auth your application default credentials. (This saves an access token for your application so it can access the Dataflow and Resource Manager APIs.)
+
+```
+$ gcloud auth application-default login
+```
+
+You can use the same Google account that you used previously.
+
+Next, use the `run_devserver.py` script.
 
 ```
 $ python run_devserver.py
 ```
 
-This will launch a local server listening on port 8080. You can run the scanner by accessing this url:
+This will launch a local server listening on port 8080. Start the scanner by accessing this url:
 
 ```
 http://localhost:8080/check_states

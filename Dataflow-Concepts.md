@@ -1,4 +1,4 @@
-# Dataflow Essentials
+## Dataflow Essentials
 
 At the heart of Policy Scanner is [Google Cloud Dataflow](https://cloud.google.com/dataflow/), which executes parallel batch processing jobs to join policies and handle the input and output. These jobs are called ["pipelines"](https://cloud.google.com/dataflow/model/pipelines) in Dataflow.
 
@@ -11,7 +11,7 @@ You can chain transforms to make a pipeline and execute it in the cloud.
 Policy Scanner has several built-in actions in
 `com.google.cloud.security.scanner.actions`.
 
-# Developing your own transforms
+## Developing your own pipelines
 If you need a custom action or pipeline, you can write your own and combine it
 with the provided actions.
 

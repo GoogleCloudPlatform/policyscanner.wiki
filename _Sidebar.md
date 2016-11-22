@@ -9,6 +9,7 @@
      * [[Local Server|Deployment#local-server]]
      * [[Google Cloud|Deployment#google-cloud]]
      * [[Checking Output|Deployment#checking-output]]
+* [[IAM Role Matrix|IAM-Role-Matrix]]
 * [[Policy Versioning|Policy-Versioning]]
 * [[Dataflow Concepts|Dataflow-Concepts]]
 * [[Troubleshooting|Troubleshooting]]

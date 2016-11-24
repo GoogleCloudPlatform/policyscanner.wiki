@@ -4,7 +4,7 @@
 * [Google Cloud SDK](https://cloud.google.com/sdk/downloads) - For running commandline tools related to your project
 * Google Cloud Organization - [Create an organization](https://cloud.google.com/resource-manager/docs/creating-managing-organization), if you have not already
 * [JDK 1.7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - Check what Java Development Kit (JDK) version you have by going to your terminal and running `javac -version`. If you don't have it already, you'll need to install it. Make sure to get JDK, not just Java SE.
-* [Apache Maven](https://maven.apache.org/download.cgi) - for deploying the scanner
+* [Apache Maven](https://maven.apache.org/download.cgi) - for building, running, and deploying this project
 * Python - for running the setup/local devserver script
 
 
@@ -15,7 +15,7 @@
   1. In your Terminal, run `gcloud auth login`. This should open a browser window and take you to Google to log in.
   2. Login with the Google account that you'll use to create your project.
 
-2. Set up Google Cloud to deploy the scanner. We HIGHLY RECOMMEND creating a SEPARATE project for Policy Scanner.
+2. Set up Google Cloud to deploy the scanner. We HIGHLY RECOMMEND creating or using a SEPARATE project for Policy Scanner.
   1. In Terminal, create a new project with a unique PROJECT_ID:  
      `gcloud alpha projects create PROJECT_ID`
   2. Then create an AppEngine app:  

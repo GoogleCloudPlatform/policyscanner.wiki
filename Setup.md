@@ -10,7 +10,7 @@
 
 ## Installation
 
-1. Make sure everything in [[requirements|Installation#requirements]] is installed. You might need to put your maven installation (the executable name is `mvn`) location on your path, e.g.
+1. Make sure everything in [[Requirements|Setup#requirements]] is installed/setup. You might need to put your maven installation (the executable name is `mvn`) location on your path, e.g.
 
   ```
   $ PATH=$PATH:/path/to/maven/installation
@@ -66,13 +66,13 @@
     1. `POLICY_SCANNER_ORG_NAME` - the name of the org you want to scan.
     2. `POLICY_SCANNER_ORG_ID` - the numeric ID of the org you want to scan.
     3. `POLICY_SCANNER_INPUT_REPOSITORY_URL` - the name of the GCS bucket that
-       contains the checked-in policies, e.g. "sample-project-879.appspot.com".
+       contains the checked-in policies, e.g. "sample-project-879.appspot.com". You can use the default or specify your own.
     4. `POLICY_SCANNER_SINK_URL` - a prefix for your output files (must start with "gs://"), e.g.  
-       `gs://sample-project-879.appspot.com/OUTPUT`.
+       `gs://sample-project-879.appspot.com/OUTPUT`. You can use the default or specify your own.
     5. `POLICY_SCANNER_DATAFLOW_TMP_BUCKET` - the name of the GCS bucket where Dataflow
         will store temporary files during the execution of the pipeline.
         This is only used when running the pipeline on Google Cloud. Can be the
-        same as `POLICY_SCANNER_INPUT_REPOSITORY_URL`.
+        same as `POLICY_SCANNER_INPUT_REPOSITORY_URL`. You can use the default or specify your own.
 
 ## Running the Scanner
 After finishing your setup and configuration, it's time to [[deploy|Deployment]].

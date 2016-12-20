@@ -10,26 +10,32 @@
 
 ## Installation
 
-1. Login to Google Cloud.
+1. Make sure everything in [[requirements|Installation#Requirements]] is installed. You might need to put your maven installation (the executable name is `mvn`) location on your path, e.g.
+```$ PATH=$PATH:/path/to/maven/installation
+$ export $PATH
+```
+2. Login to Google Cloud.
 
   1. In your Terminal, run `gcloud auth login`. This should open a browser window and take you to Google to log in.
   2. Login with the Google account that you'll use to create your project.
 
-2. Set up Google Cloud to deploy the scanner. We HIGHLY RECOMMEND creating or using a SEPARATE project for Policy Scanner.
+3. Set up Google Cloud to deploy the scanner. We HIGHLY RECOMMEND creating or using a SEPARATE project for Policy Scanner.
   1. In Terminal, create a new project with a unique PROJECT_ID:  
      `gcloud alpha projects create PROJECT_ID`
-  2. Then create an AppEngine app:  
+  2. Also initialize your gcloud environment to know about your new project:
+     `gcloud init`
+  3. Then create an AppEngine app:  
      `gcloud app create`
-  3. After you create your project, note your [project number and ID](https://support.google.com/cloud/answer/6158840?hl=en).
-  4. Enable [Billing](https://support.google.com/cloud/answer/6158867?hl=en) for your project.
-  5. Enable the following in [API Manager](https://support.google.com/cloud/answer/6158841?hl=en&ref_topic=6262490):
+  4. After you create your project, note your [project number and ID](https://support.google.com/cloud/answer/6158840?hl=en).
+  5. Enable [Billing](https://support.google.com/cloud/answer/6158867?hl=en) for your project.
+  6. Enable the following in [API Manager](https://support.google.com/cloud/answer/6158841?hl=en&ref_topic=6262490):
      * Resource Manager
      * Dataflow
-  6. Add the ["Compute Engine default service account"](https://developers.google.com/identity/protocols/application-default-credentials)
+  7. Add the ["Compute Engine default service account"](https://developers.google.com/identity/protocols/application-default-credentials)
      (`PROJECT_NUMBER-compute@developer.gserviceaccount.com`) to the
      Organization-level IAM settings and give it the "Browser" role.
 
-3. Upload your policies into Google Cloud Storage (GCS).
+4. Upload your policies into Google Cloud Storage (GCS).
   1. Create a bucket in GCS (or use an existing one, like the default `PROJECTID.appspot.com`).
      This is where your known-good policies will reside.
   2. Create a folder and name it your organization name (case and punctuation sensitive) in
@@ -45,7 +51,7 @@
        `gs://bucket-name/org-id/project-id/POLICY`.
   5. For more information about policy file format, refer to this [documentation](https://cloud.google.com/iam/docs/granting-changing-revoking-access).
 
-4. Configure the project.
+5. Configure the project.
   1. Clone this repository:  
      `git clone https://github.com/GoogleCloudPlatform/policyscanner.git`
   2. Enter your project ID in the `<app.id>` field in the pom.xml file

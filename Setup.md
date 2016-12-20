@@ -10,10 +10,13 @@
 
 ## Installation
 
-1. Make sure everything in [[requirements|Installation#Requirements]] is installed. You might need to put your maven installation (the executable name is `mvn`) location on your path, e.g.
-```$ PATH=$PATH:/path/to/maven/installation
-$ export $PATH
-```
+1. Make sure everything in [[requirements|Installation#requirements]] is installed. You might need to put your maven installation (the executable name is `mvn`) location on your path, e.g.
+
+  ```
+  $ PATH=$PATH:/path/to/maven/installation
+  $ export $PATH
+  ```
+
 2. Login to Google Cloud.
 
   1. In your Terminal, run `gcloud auth login`. This should open a browser window and take you to Google to log in.

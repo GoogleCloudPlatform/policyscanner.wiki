@@ -3,7 +3,7 @@
 * Google Cloud account - Policy Scanner will be deployed to AppEngine
 * [Google Cloud SDK](https://cloud.google.com/sdk/downloads) - For running commandline tools related to your project
 * Google Cloud Organization - [Create an organization](https://cloud.google.com/resource-manager/docs/creating-managing-organization), if you have not already
-* [JDK 1.7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - Check what Java Development Kit (JDK) version you have by going to your terminal and running `javac -version`. If you don't have it already, you'll need to install it. Make sure to get JDK, not just Java SE.
+* [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - Check what Java Development Kit (JDK) version you have by going to your terminal and running `javac -version`. If you don't have it already, you'll need to install it. Make sure to get JDK, not just Java SE.
 * [Apache Maven](https://maven.apache.org/download.cgi) - for building, running, and deploying this project
 * Python - for running the setup/local devserver script
 
@@ -57,12 +57,9 @@
 5. Configure the project.
   1. Clone this repository:  
      `git clone https://github.com/GoogleCloudPlatform/policyscanner.git`
-  2. Enter your project ID in the `<app.id>` field in the pom.xml file
-      in the root of the git directory.
-  3. Enter a version for your app in the `<app.version>` field in the
-     pom.xml file. This is set to 1 by default.
   4. Update the following environment variables in
-     `src/main/webapp/WEB-INF/appengine-web.xml`:
+     `src/main/appengine/app.yaml`:
+    1. `PROJECT_ID` - the project ID (not project number)
     1. `POLICY_SCANNER_ORG_NAME` - the name of the org you want to scan.
     2. `POLICY_SCANNER_ORG_ID` - the numeric ID of the org you want to scan.
     3. `POLICY_SCANNER_INPUT_REPOSITORY_URL` - the name of the GCS bucket that

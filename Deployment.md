@@ -23,10 +23,10 @@ http://localhost:8080/check_states
 If you want to have access to things like cron and scalable Dataflow jobs, you should deploy Policy Scanner to Cloud Platform:
 
 ```
-$ mvn appengine:update
+$ mvn appengine:deploy
 ```
 
-After the command completes, check whether you can access Policy Scanner, e.g. `https://PROJECT_ID.appspot.com/`.
+Note that this deploys a new version of your app to App Engine. After the command completes, check whether you can access Policy Scanner, e.g. `https://PROJECT_ID.appspot.com/`.
 
 To run the scanner, you would access `/check_states`, e.g.
 

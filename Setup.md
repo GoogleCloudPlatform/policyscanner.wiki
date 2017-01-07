@@ -52,7 +52,7 @@
     2. A sample policy file has been provided in `resources/examples/policies`.
     3. The standard url for a project's policy would be  
        `gs://bucket-name/org-id/project-id/POLICY`.
-  5. For more information about policy file format, refer to this [documentation](https://cloud.google.com/iam/docs/granting-changing-revoking-access).
+  5. More information: [Policy File format](https://cloud.google.com/iam/docs/granting-changing-revoking-access).
 
 5. Configure the project.
   1. Clone this repository:  
